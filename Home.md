@@ -3,8 +3,9 @@
 Для работы с этим поиском нужно что бы массив был обязательно отсортирован.
 Суть поиска заключается в том, что мы задаем длину прыжка по массиву(обычно это корень длинны массива), допустим это 5 и потом сравниваем пятый элемент массива с элементом который ищем, если он меньше, то мы снова прыгаем на 5 элементов и сравниваем с нужным нам.
 
+`
 
-`public static int searchJump(int[] array, int searchElement) {
+public static int searchJump(int[] array, int searchElement) {
     int arrayLength = array.length;
     int jump = (int) Math.sqrt(array.length);
     int previousStep = 0;
